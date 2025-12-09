@@ -22,3 +22,6 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+=======
+# food-fest-ticket-landing-page
+>>>>>>> b3e98aca2a570a22b2f5481b124da6ef61015dc4
